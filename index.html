@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A letter for Marmoraty ♡</title>
+  <style>
+    *{box-sizing:border-box} body{margin:0;min-height:100vh;background:radial-gradient(circle at 20% 15%,#25202a 0,#111014 35%,#080808 100%);color:#f7f3f5;font-family:Tahoma,Arial,sans-serif;display:grid;place-items:center;padding:24px}
+    .card{width:min(100%,560px);border:1px solid #ffffff20;background:#171519eF;border-radius:24px;padding:30px 24px;box-shadow:0 20px 70px #0009;text-align:center}
+    .heart{font-size:30px;color:#eee;margin-bottom:8px}.eyebrow{color:#c9bdc7;font-size:13px;letter-spacing:1px}.title{font-size:clamp(25px,6vw,36px);margin:12px 0 8px}.sub{color:#c8c0c7;line-height:1.8;margin:0 0 22px}
+    input{width:100%;padding:15px;border-radius:12px;border:1px solid #ffffff30;background:#0e0d10;color:white;text-align:center;font-size:18px;outline:none}button,.song{display:inline-block;border:0;border-radius:12px;padding:13px 20px;margin-top:13px;background:#eee;color:#171519;font-weight:700;font-size:15px;text-decoration:none;cursor:pointer}
+    .error{color:#ffb7c4;min-height:22px;font-size:13px;margin-top:10px}.letter{display:none;text-align:right;line-height:2.15;font-size:16px;white-space:pre-line}.letter h2{text-align:center;font-size:24px;margin:0 0 18px}.song-wrap{text-align:center;border-top:1px solid #ffffff20;margin-top:22px;padding-top:18px}.song-note{font-size:12px;color:#bdb4bc;margin-top:8px}.player{position:relative;width:100%;aspect-ratio:16/9;margin-top:14px;border-radius:14px;overflow:hidden;background:#080808}.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .favorites{margin-top:26px;padding-top:22px;border-top:1px solid #ffffff20;text-align:center}
+    .favorites h3{font-size:21px;line-height:1.7;margin:0 0 16px;color:#fff}
+    .boxes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .love-box{min-height:118px;display:grid;place-items:center;padding:14px 11px;border:1px solid #ffffff26;border-radius:16px;background:linear-gradient(145deg,#25212a,#131116);color:#f5edf3;line-height:1.8;font-size:14px;box-shadow:0 8px 24px #0004;cursor:pointer;text-align:center;width:100%;font-family:inherit}
+    .love-box .inside{display:none}
+    .love-box.open .inside{display:block}
+    .love-box.open .closed-label{display:none}
+    .closed-label{font-size:17px;letter-spacing:1px}
+    .love-box:focus-visible{outline:2px solid #eee;outline-offset:3px}
+    @media(max-width:380px){.boxes{grid-template-columns:1fr}.love-box{min-height:90px}}
+    .stars{color:#e8dfe8;letter-spacing:7px;margin-top:18px;font-size:14px}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="heart">♡</div>
+    <div class="eyebrow">A LITTLE SURPRISE FOR YOU</div>
+    <h1 class="title">A letter for Marmoraty</h1>
+    <p class="sub">You have a little message waiting for you... 🤍</p>
+    <section id="lock">
+      <input id="password" type="password" inputmode="numeric" placeholder="Enter the password" aria-label="Password">
+      <button onclick="unlock()">Unlock my letter ♡</button>
+      <div class="error" id="error"></div>
+    </section>
+    <section class="letter" id="letter">
+      <h2>For my Marmoraty 🤍</h2>
+      كل سنة وأنت طيب يا مرمورتي، وكل سنة وإحنا سوا. 🤍
+
+      حبيت بما إنها أول سنة لينا مع بعض أعمل حاجة تبقى ذكرى حلوة لينا، وحبيت أقولك إني بحبك من بدري أوي، ومن أول فترة اتكلمنا فيها، بس كنت خايفة من حاجات كتير.
+
+      حبك بيكبر في قلبي كل يوم أكتر من اللي قبله، وأنت أحسن حاجة حصلتلي في السنة دي. مهما كان فيها حاجات وحشة، وجودك لوحده بيخليني مطمنة.
+
+      يا رب السنة الجاية تكون معايا، ونفضل سوا ونعيش ذكريات أحلى وأحلى. وكل سنة وأنت أهم حاجة وأحلى حاجة حصلتلي يا مرمورتي. 😋🤍🤍🤍🤍🤍🤍
+      <section class="favorites">
+        <h3>حبيت أعرفك إيه أكتر حاجة بحبها فيك؟ 🤍</h3>
+        <p class="song-note">اختار صندوق وافتحه واحدة واحدة 🤍</p>
+        <div class="boxes">
+          <button class="love-box" type="button" aria-expanded="false"><span class="closed-label">افتحني ♡</span><span class="inside">أنت فاكرني هقولك أكتر حاجة بحبها فيك؟ أنا بحب كل حاجة فيك، ربنا يديمك ليا يا حبيبي 🤍</span></button>
+          <button class="love-box" type="button" aria-expanded="false"><span class="closed-label">افتحني ♡</span><span class="inside">أنت فاكرني هقولك أكتر حاجة بحبها فيك؟ أنا بحب كل حاجة فيك، ربنا يديمك ليا يا حبيبي 🤍</span></button>
+          <button class="love-box" type="button" aria-expanded="false"><span class="closed-label">افتحني ♡</span><span class="inside">أنت فاكرني هقولك أكتر حاجة بحبها فيك؟ أنا بحب كل حاجة فيك، ربنا يديمك ليا يا حبيبي 🤍</span></button>
+          <button class="love-box" type="button" aria-expanded="false"><span class="closed-label">افتحني ♡</span><span class="inside">أنت فاكرني هقولك أكتر حاجة بحبها فيك؟ أنا بحب كل حاجة فيك، ربنا يديمك ليا يا حبيبي 🤍</span></button>
+          <button class="love-box" type="button" aria-expanded="false"><span class="closed-label">افتحني ♡</span><span class="inside">أنت فاكرني هقولك أكتر حاجة بحبها فيك؟ أنا بحب كل حاجة فيك، ربنا يديمك ليا يا حبيبي 🤍</span></button>
+          <button class="love-box" type="button" aria-expanded="false"><span class="closed-label">افتحني ♡</span><span class="inside">أنت فاكرني هقولك أكتر حاجة بحبها فيك؟ أنا بحب كل حاجة فيك، ربنا يديمك ليا يا حبيبي 🤍</span></button>
+        </div>
+      </section>
+      <div class="song-wrap">
+        <div>🎵 أغنيتنا</div>
+        <div class="player">
+          <iframe src="https://www.youtube-nocookie.com/embed/fIV-ftE7fLI?rel=0&playsinline=1" title="Arsenik - Leh La" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="song-note">اضغطي على ▶️ لتشغيل الأغنية 🤍 ولو مش ظهرت، افتحيها على YouTube.</div>
+        <a class="song" href="https://www.youtube.com/watch?v=fIV-ftE7fLI" target="_blank" rel="noopener">فتح الأغنية على YouTube</a>
+      </div>
+      <div class="stars">✦ · ♡ · ✦</div>
+    </section>
+  </main>
+  <script>
+    function unlock(){
+      const value=document.getElementById('password').value;
+      if(value==='1122'){
+        document.getElementById('lock').style.display='none';
+        document.querySelector('.sub').style.display='none';
+        document.getElementById('letter').style.display='block';
+      }else{
+        document.getElementById('error').textContent='الباسورد مش صح، جرّب تاني 🤍';
+      }
+    }
+    document.getElementById('password').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
+    document.querySelectorAll('.love-box').forEach(box=>{
+      box.addEventListener('click',()=>{
+        const opened=box.classList.toggle('open');
+        box.setAttribute('aria-expanded',String(opened));
+      });
+    });
+  </script>
+</body>
+</html>
